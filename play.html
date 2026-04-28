@@ -97,8 +97,8 @@
     document.title = title + ' · 古诗朗诵';
   }
 
-  // 拼接 mp3 直链
-  const url = 'https://github.com/wilsonxwli/tang-poems-audio/releases/download/V1/' + id + '.mp3';
+  // 拼接 mp3 直链 —— 同域 Pages 路径，无跨域无重定向问题
+  const url = 'audio/' + id + '.mp3';
   player.src = url;
 
   player.addEventListener('error', function(){
